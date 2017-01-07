@@ -1,2 +1,2 @@
 Page 2
-[Startsida[Home]]
+[[Startsida|Home]]
